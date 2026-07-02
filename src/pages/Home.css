@@ -1,0 +1,103 @@
+.home {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #f8f6f0 0%, #eef5f0 100%);
+  color: #1a2744;
+}
+
+.home-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem 0;
+}
+
+.home-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #fff;
+  color: #0d5c3b;
+  box-shadow: 0 2px 12px rgba(13, 92, 59, 0.12);
+  border: 1px solid rgba(13, 92, 59, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.home-icon-btn:last-child {
+  color: #14365c;
+  border-color: rgba(20, 54, 92, 0.2);
+}
+
+.home-icon-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(13, 92, 59, 0.18);
+}
+
+.home-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.5rem 2.5rem;
+  text-align: center;
+}
+
+.home-logo {
+  max-width: min(320px, 88vw);
+  height: auto;
+  filter: drop-shadow(0 8px 24px rgba(20, 54, 92, 0.12));
+}
+
+.home-tagline {
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #3d4a5c;
+  max-width: 22rem;
+}
+
+.home-actions {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  width: 100%;
+  max-width: 18rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.25rem;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-user {
+  background: linear-gradient(135deg, #0d8f5c 0%, #0d5c3b 100%);
+  color: #fff;
+  box-shadow: 0 4px 18px rgba(13, 92, 59, 0.35);
+}
+
+.btn-employee {
+  background: #fff;
+  color: #14365c;
+  border: 2px solid #14365c;
+  box-shadow: 0 2px 12px rgba(20, 54, 92, 0.08);
+}

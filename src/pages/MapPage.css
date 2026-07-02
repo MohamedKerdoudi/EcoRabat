@@ -1,0 +1,49 @@
+.map-page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #e8eef2;
+}
+
+.map-head {
+  padding: 1rem 1.25rem 0.75rem;
+  background: linear-gradient(180deg, #f8f6f0 0%, #eef5f0 100%);
+}
+
+.map-head h1 {
+  font-size: 1.25rem;
+  margin: 0.35rem 0 0;
+  color: #14365c;
+}
+
+.map-sub {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  color: #5a6570;
+}
+
+.map-back {
+  color: #0d5c3b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.map-wrap {
+  flex: 1;
+  min-height: 420px;
+  padding: 0 0.75rem 1rem;
+}
+
+.map-leaflet {
+  height: min(72dvh, 560px);
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(20, 54, 92, 0.12);
+  border: 1px solid rgba(20, 54, 92, 0.12);
+}
+
+.leaflet-container {
+  font-family: inherit;
+}

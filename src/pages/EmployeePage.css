@@ -1,0 +1,177 @@
+.ep {
+  min-height: 100dvh;
+  background: linear-gradient(180deg, #f8f6f0 0%, #eef5f0 100%);
+  padding: 1rem 1.25rem 2rem;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.ep-head h1 {
+  font-size: 1.35rem;
+  color: #14365c;
+  margin: 0.35rem 0 0;
+}
+
+.ep-sub {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  color: #5a6570;
+}
+
+.ep-back {
+  color: #0d5c3b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.ep-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.15rem 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 16px rgba(20, 54, 92, 0.06);
+  border: 1px solid rgba(13, 92, 59, 0.08);
+}
+
+.ep-card h2 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  color: #14365c;
+}
+
+.ep-hint {
+  font-size: 0.88rem;
+  color: #5a6570;
+  margin: 0 0 1rem;
+  line-height: 1.45;
+}
+
+.ep-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3d4a5c;
+}
+
+.ep-label input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.35rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  font-size: 1rem;
+}
+
+.ep-fieldset {
+  border: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.ep-fieldset legend {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3d4a5c;
+  margin-bottom: 0.5rem;
+}
+
+.ep-radio {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.ep-reader {
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #1a2744;
+}
+
+.ep-reader.on {
+  min-height: 260px;
+}
+
+.ep-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.85rem 0;
+}
+
+.ep-btn {
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  border: 2px solid #14365c;
+  background: #fff;
+  color: #14365c;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.ep-btn.primary {
+  background: linear-gradient(135deg, #14365c 0%, #1e4d7a 100%);
+  color: #fff;
+  border-color: transparent;
+}
+
+.ep-btn.full {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.85rem;
+}
+
+.ep-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.ep-row input {
+  flex: 1;
+  margin-top: 0;
+}
+
+.ep-note {
+  font-size: 0.82rem;
+  color: #7a8490;
+  margin: 0 0 0.75rem;
+}
+
+.ep-qr-section {
+  border-color: rgba(20, 54, 92, 0.2);
+}
+
+.ep-qr {
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0 1rem;
+}
+
+.ep-msg {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  font-size: 0.92rem;
+}
+
+.ep-msg.ok {
+  background: #e8f5ee;
+  color: #0d5c3b;
+}
+
+.ep-msg.err {
+  background: #fde8e8;
+  color: #b00020;
+}
+
+.ep-note-card {
+  font-size: 0.85rem;
+  color: #5a6570;
+  line-height: 1.5;
+}
